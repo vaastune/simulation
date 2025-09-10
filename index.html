@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protein Folding Simulation</title>
+    
+    <!-- Three.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.155.0/build/three.min.js"></script>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div id="info">
+        <h3>Protein Folding Simulation</h3>
+        <p>Interactive 3D visualization inspired by Folding@home</p>
+        <p>Move your mouse to control the camera</p>
+    </div>
+
+    <!-- JavaScript modules -->
+    <script src="js/ProteinChain.js"></script>
+    <script src="js/SimulationManager.js"></script>
+    <script src="js/SimulationUI.js"></script>
+    
+    <script>
+        // Initialize the simulation
+        document.addEventListener('DOMContentLoaded', () => {
+            const simulationManager = new SimulationManager();
+            const ui = new SimulationUI(simulationManager);
+            
+            console.log('Protein Folding Simulation initialized!');
+        });
+    </script>
+</body>
+</html>
